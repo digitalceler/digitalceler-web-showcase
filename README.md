@@ -76,7 +76,17 @@
 
 ## 📸 Capturas
 
-> *Próximamente — agrega tus capturas en la carpeta `assets/screenshots/`*
+![Inicio de digitalceler.com](assets/screenshots/home.png)
+
+![Sección de servicios](assets/screenshots/servicios.png)
+
+![Portafolio de proyectos](assets/screenshots/portafolio.png)
+
+![Planes y precios](assets/screenshots/precios.png)
+
+![Productos SaaS y membresías](assets/screenshots/productos.png)
+
+![Contacto](assets/screenshots/contacto.png)
 
 ---
 
